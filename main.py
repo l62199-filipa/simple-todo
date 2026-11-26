@@ -2,7 +2,7 @@
 import sys
 from todo import TodoManager
 
-WELCOME = "Bem vindo a Simple TODO"
+WELCOME = "Bem vindo a Simple TODO (conflito)"
 
 
 def print_usage():

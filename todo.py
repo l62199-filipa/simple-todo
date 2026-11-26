@@ -37,9 +37,11 @@ class TodoManager:
         # 1. Adicionar um novo parâmetro 'urgent=False' a esta função
         # 2. Guardar no dicionário da tarefa a chave 'urgent': urgent
         # 3. Atualizar chamadas em main.py para passar esse parâmetro
+        urgent = False
         task = {
             "description": description,
             "done": False,
+            "urgent": urgent,
             # 'urgent' não está presente - é aqui que os alunos devem adicionar
             "created": datetime.utcnow().isoformat() + "Z"
         }

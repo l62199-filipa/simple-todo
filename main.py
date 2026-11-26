@@ -35,9 +35,12 @@ def main():
         if not args:
             print("Error: missing description")
             return
-        description = " ".join(args)
+        elif argr == "--urgent":
+            description = "--urgent".join(args)
+            manager.add_task(description)
         # Por enquanto, chama add_task sem o parâmetro urgent (default).
-        manager.add_task(description)
+            urgent = true
+            
     elif cmd == "done":
         if len(sys.argv) < 3:
             print("Error: missing id")
